@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "node --require ./scripts/register-typescript6.cjs ./node_modules/eslint/bin/eslint.js .",
     "typecheck": "tsc --noEmit",
-    "test": "node --test test/**/*.test.mjs",
+    "test": "node --test test/*.test.mjs",
     "audit": "npm audit --audit-level=high"
   },
   "dependencies": {
